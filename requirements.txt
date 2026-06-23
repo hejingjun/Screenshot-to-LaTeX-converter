@@ -1,0 +1,15 @@
+# Core
+pix2tex[api]>=0.0.30
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Desktop
+pywebview>=5.0
+pystray>=0.19
+
+# PyTorch (CPU) — install from https://download.pytorch.org/whl/cpu
+torch
+torchvision
+
+# Build
+pyinstaller>=6.0

@@ -1,0 +1,9 @@
+build_venv/
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.claude/
+*.log
+*.json.tmp
